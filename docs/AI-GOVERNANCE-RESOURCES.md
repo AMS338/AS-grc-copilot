@@ -47,3 +47,7 @@ These resources are educational templates. They do not guarantee compliance, cer
 ## Contact
 
 For scoped GRC and AI governance advisory enquiries, use the contact details on the [Shorbagy Consultation storefront](https://shorbagy82.gumroad.com/).
+
+## Partner delivery opportunities
+
+For cybersecurity consultancies and MSPs interested in overflow GRC / PMO delivery support, see the [partner prospect shortlist and positioning notes](PARTNER-PROSPECT-SHORTLIST.md).
