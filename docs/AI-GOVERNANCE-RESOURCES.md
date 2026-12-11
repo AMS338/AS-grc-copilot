@@ -22,6 +22,12 @@ The paid **Enterprise AI Governance & DLP Readiness Toolkit** is designed to hel
 
 [View the toolkit — $29](https://shorbagy82.gumroad.com/l/ai-governance-dlp-toolkit)
 
+## Need a human-led first review?
+
+The fixed-scope **AI Governance Quick Review** is USD 99 and covers up to 3 AI use cases, a prioritized gap summary, a 30-day action tracker and a scheduled 30-minute readout. Target delivery is 3 business days after the agreed intake is complete.
+
+[View the Quick Review scope](AI-GOVERNANCE-QUICK-REVIEW-OFFER.md) · [Purchase / request the assessment](https://shorbagy82.gumroad.com/l/ai-governance-readiness-assessment)
+
 ## Who this is for
 
 - GRC and compliance professionals
