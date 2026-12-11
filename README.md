@@ -37,3 +37,9 @@ See [Product roadmap](docs/PRODUCT-ROADMAP.md). Next priorities include usabilit
 ## AI governance resources
 
 See [AI Governance & DLP Readiness Resources](docs/AI-GOVERNANCE-RESOURCES.md) for a free readiness checklist and optional editable implementation toolkit.
+
+## Commercial resources
+
+- [AI Governance Quick Review offer](docs/AI-GOVERNANCE-QUICK-REVIEW-OFFER.md)
+- [Direct outreach pack](docs/DIRECT-OUTREACH-PACK.md)
+- [Client intake brief](docs/AI-GOVERNANCE-CLIENT-INTAKE.md)
