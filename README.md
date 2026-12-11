@@ -33,3 +33,7 @@ Early prototype — built for workflow exploration and CEO review. Not productio
 
 ## Roadmap
 See [Product roadmap](docs/PRODUCT-ROADMAP.md). Next priorities include usability testing, security review, accessible validation, a complete control catalog sourced appropriately, and an approved hosting/data architecture before any multi-user deployment.
+
+## AI governance resources
+
+See [AI Governance & DLP Readiness Resources](docs/AI-GOVERNANCE-RESOURCES.md) for a free readiness checklist and optional editable implementation toolkit.
