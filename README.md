@@ -17,8 +17,17 @@ Early prototype — built for workflow exploration and CEO review. Not productio
 - **Audit evidence:** track evidence descriptions, references, owners, review dates, and status.
 - **Data portability:** JSON backup/import and CSV exports.
 
+## Free browser tools
+
+A new [Shorbagy Labs Free Tools hub](free-tools/index.html) includes:
+- Invoice & Payment Tracker for freelancers.
+- AI API Cost Calculator for AI builders.
+- Local PII Scanner for spotting common personal-data patterns before sharing text.
+
+These utilities run in the browser without an API key or backend. See [their documentation](free-tools/README.md) for privacy notes and limitations.
+
 ## Important limitations
-- Data is stored in the current browser profile using local storage; there is no server-side database, user authentication, encryption-at-rest guarantee, or team synchronization.
+- Data in the GRC prototype is stored in the current browser profile using local storage; there is no server-side database, user authentication, encryption-at-rest guarantee, or team synchronization.
 - Do not enter confidential, personal, regulated, customer, or production banking information.
 - The included control list is a small starter sample, not the complete ISO/IEC 27001:2022 Annex A control set. Verify licensed standard content and organizational applicability independently.
 - Risk rating thresholds are illustrative. Each organization must approve its own methodology, appetite, escalation thresholds, and acceptance criteria.
