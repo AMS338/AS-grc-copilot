@@ -11,6 +11,10 @@ A collection of lightweight, privacy-first browser utilities for freelancers, sm
 | [Local PII Scanner](pii-scanner.html) | Pattern-match common email, phone, IPv4 and payment-card formats locally. |
 | [Vendor Risk Assessment Lite](vendor-risk-assessment.html) | Score six supplier risk factors, capture notes and export a first-pass review. |
 | [AI Use-Case Risk Triage](ai-use-case-triage.html) | Capture AI use cases, identify risk signals and generate suggested governance actions. |
+| [Simple Project Planner](simple-project-planner.html) | Track tasks, owners, due dates, priority and status. |
+| [Freelancer Hourly Rate Calculator](freelancer-hourly-rate-calculator.html) | Estimate a minimum hourly rate from costs, income target and billable hours. |
+| [Mini CRM](mini-crm.html) | Track prospects, pipeline stages and follow-ups locally. |
+| [Meeting Action Tracker](meeting-action-tracker.html) | Convert meeting actions into assigned, trackable tasks. |
 
 ## Run
 Open [index.html](index.html) in a modern browser. No build step, account, API key or backend is required.
