@@ -2,13 +2,16 @@
 
 A practical, browser-based GRC workspace prototype for cybersecurity risk management, ISO/IEC 27001 control tracking, audit evidence organization, and management visibility.
 
-## Free browser tools
-The [Shorbagy Labs Free Tools hub](free-tools/index.html) now includes:
+## Shorbagy Labs Smart Tools
+The [Shorbagy Labs Smart Tools hub](free-tools/index.html) includes browser-based utilities and paid companion template kits, including:
 - Invoice & Payment Tracker
 - AI Cost Calculator
 - Local PII Scanner
 - Vendor Risk Assessment Lite
 - AI Use-Case Risk Triage
+- Job Match Copilot
+- SaaS Spend Leak Detector
+- Freelance Scope & Quote Builder
 
 All are lightweight browser utilities. Review [tool documentation](free-tools/README.md) for privacy notes and limitations.
 
