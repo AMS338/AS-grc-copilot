@@ -64,6 +64,16 @@ What is the biggest blocker to reviewing AI use cases in your organization?
 #AIGovernance #ResponsibleAI #GRC #CyberRisk #AI
 
 
+## Additional tools shipped in this expansion
+
+Beyond the initial GRC/AI pair, four cross-category tools have been added to the free-tools hub:
+- Simple Project Planner — tasks, owners, due dates, priority, status and exports.
+- Freelancer Hourly Rate Calculator — estimate a rate from a target income, costs, billable hours and a user-entered buffer.
+- Mini CRM & Follow-up Board — locally track contacts, sales stage and follow-up actions.
+- Meeting Action Tracker — assign meeting actions, due dates and update status.
+
+These are lightweight MVPs. Their source code has been syntax-checked; perform browser-level interaction and mobile QA before describing them as fully production-ready.
+
 ## Broader product portfolio — 12-week idea backlog
 
 The roadmap is intentionally multi-category. These ideas are hypotheses to validate, not claims of proven demand.
