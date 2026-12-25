@@ -63,6 +63,69 @@ What is the biggest blocker to reviewing AI use cases in your organization?
 
 #AIGovernance #ResponsibleAI #GRC #CyberRisk #AI
 
+
+## Broader product portfolio — 12-week idea backlog
+
+The roadmap is intentionally multi-category. These ideas are hypotheses to validate, not claims of proven demand.
+
+| Week | Tool A | Tool B | Category |
+|---|---|---|---|
+| 1 | Vendor Risk Assessment Lite | AI Use-Case Risk Triage | GRC / AI governance |
+| 2 | Simple Project Planner | Meeting-to-Action Tracker | Productivity / project work |
+| 3 | Freelancer Profit & Hourly Rate Calculator | Expense & Subscription Tracker | Finance administration |
+| 4 | Mini CRM & Follow-up Board | Proposal / Quote Builder | Sales / freelancer operations |
+| 5 | Content Calendar & Caption Planner | UTM Link Builder | Marketing / creator workflow |
+| 6 | Study Planner & Revision Scheduler | Quiz / Flashcard Generator | Education |
+| 7 | Employee Onboarding Checklist | Interview Scorecard with job-related criteria | HR administration |
+| 8 | Customer Support Response Library | Complaint & Resolution Tracker | Customer support |
+| 9 | CSV Cleaner & Column Mapper | Duplicate Contact Finder (user-provided files only) | Data productivity |
+| 10 | Website Accessibility Checklist | Privacy Notice Information Checklist | Web / privacy |
+| 11 | Personal Habit & Goal Tracker | Household Budget Planner | Personal productivity |
+| 12 | Business Continuity Exercise Planner | Incident Lessons-Learned Tracker | Business operations |
+
+### Additional idea pool
+- Appointment and booking availability planner (manual scheduling, no unauthorized calendar access).
+- Simple inventory reorder calculator.
+- Break-even and pricing calculator.
+- Cash-flow forecast worksheet (user-entered assumptions, no bank login).
+- Client project handover checklist.
+- Scope-change and decision log.
+- Email subject-line and readability helper.
+- Product description and FAQ generator with user review.
+- Event budget and guest checklist.
+- Travel itinerary and packing planner.
+- Job application tracker and CV tailoring checklist.
+- Course launch checklist and learning progress tracker.
+- Website launch QA checklist.
+- Document version and approval register.
+- Simple SLA / response-time calculator.
+- Carbon-footprint estimation worksheet only where factors and assumptions are transparent.
+- Accessibility-friendly color contrast checker.
+- Password policy explainer and local passphrase strength guidance (never collect or transmit actual passwords).
+
+## Legal and ethical product standard
+
+Every release must pass this checklist:
+1. **Legitimate purpose:** the tool supports lawful work and does not facilitate fraud, harassment, unauthorized access, stalking, covert surveillance, credential theft, malware, evasion or privacy invasion.
+2. **Permission and rights:** use only user-provided data or sources the user is authorized to use; respect licenses, copyright, website terms and API limits.
+3. **Privacy by design:** collect the minimum data, explain what is stored, prefer local processing, provide clear export/delete controls, and never silently transmit user data.
+4. **Security:** avoid storing secrets or payment credentials; validate file inputs; escape rendered user content; use safe defaults and document limitations.
+5. **Human review:** do not automate consequential hiring, lending, medical, legal, insurance or disciplinary decisions. Keep sensitive workflows assistive, explainable and subject to qualified human review.
+6. **Honest claims:** no fake testimonials, false scarcity, misleading pricing, invented certifications, legal-compliance guarantees or unverified performance claims.
+7. **Accessible and inclusive:** clear language, keyboard support, responsive layout, non-discriminatory criteria and understandable error states.
+8. **Quality gate:** test normal, empty, invalid and boundary inputs; test exports and persistence; document known limitations before release.
+
+### Release decision
+Publish source and free browser tools only after QA. External posts, customer data integrations, paid listings, subscriptions, spending, and commitments on behalf of the business remain subject to CEO approval.
+
+## Market signals informing prioritization
+
+- A 2026 survey of 7,296 software shoppers found productivity, efficiency and work automation were more frequently selected goals than AI alone; many project-management buyers prioritized quick setup and simplicity. This supports small, focused tools rather than bloated dashboards. Source: [Efficient App Software Selection Report 2026](https://efficient.app/blog/software-selection-report).
+- A 2026 small-business adoption report describes broad use of operational automation, particularly billing, invoicing and payment collection, and interest in improving collections. Treat this as directional survey evidence, not a universal market measurement. Source: [inTandem 2026 SMB Digital Adoption Report](https://intandem.vcita.com/content-hub/the-2026-small-business-digital-adoption-report).
+- Upwork's 2026 skills report highlights growing demand for AI integration and AI chatbot development alongside established business disciplines. This supports practical AI-enabled workflow helpers, not autonomous systems without oversight. Source: [Upwork In-Demand Skills 2026](https://investors.upwork.com/node/12681/pdf).
+
+Use these signals to generate hypotheses; validate each idea with direct user feedback, search interest, usage and willingness to pay before expanding.
+
 ## Weekly measurement
 Track: tool page views, unique users if available, outbound contact clicks, feedback, qualified conversations, paid discovery calls, conversion, and defects. Do not equate GitHub stars or impressions with revenue.
 
