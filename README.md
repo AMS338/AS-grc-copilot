@@ -16,7 +16,7 @@ The [Veyra Labs Smart Tools hub](free-tools/index.html) includes browser-based u
 All are lightweight browser utilities. Review [tool documentation](free-tools/README.md) for privacy notes and limitations.
 
 ## Weekly product pipeline
-See [Veyra Labs Weekly Product & Growth Plan](docs/SHORBAGY-LABS-WEEKLY-PLAN.md) for the two-tools-per-week cadence, eight-week idea backlog, launch posts and measurement plan.
+See [Veyra Labs Weekly Product & Growth Plan](docs/Veyra-LABS-WEEKLY-PLAN.md) for the two-tools-per-week cadence, eight-week idea backlog, launch posts and measurement plan.
 
 ## Existing GRC workspace
 Open [app/index.html](app/index.html) for the GRC Copilot prototype. It includes a risk register, starter ISO controls, audit evidence tracking and local data portability.
